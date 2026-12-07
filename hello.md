@@ -1,2 +1,2 @@
-# im learning to use git
+# im git
 #
